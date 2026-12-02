@@ -286,7 +286,7 @@ claude --settings <TAB>
 - `purge` - プロジェクトの Claude Code データ (トランスクリプト、タスク、ファイル履歴、~/.claude.json 内のエントリ) をこのコンピューターからのみ削除 (`--all`, `--dry-run`, `--interactive`, `--yes` オプション付き)
 - `setup-token` - 長期認証トークンを設定
 - `doctor` - Claude Code インストールの健全性をチェック
-- `gateway` - エンタープライズ認証/テレメトリゲートウェイを実行 (`--config` オプション付き)
+- `gateway` - エンタープライズ認証/テレメトリゲートウェイを実行 (`--check`, `--config` オプション付き)
 - `import` - 他の AI コーディングエージェント (`codex`, `gemini`, `cursor`) の設定を Claude Code にインポート (`--dry-run`, `--yes` オプション付き)
 - `update` - アップデートを確認し、利用可能な場合はインストール (パッケージマネージャーでインストールした場合はパッケージマネージャー経由で更新)
 - `plugins` - `plugin` のエイリアス

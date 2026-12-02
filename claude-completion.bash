@@ -63,13 +63,13 @@ _claude_completion() {
         Agent ListAgents Skill SendMessage SubagentHandback Workflow ToolSearch
         TaskCreate TaskGet TaskList TaskStop TaskUpdate GetTask
         Monitor CronCreate CronDelete CronList ScheduleWakeup RemoteTrigger PushNotification ReadNotifications Poll
-        EnterWorktree ExitWorktree
+        EnterWorktree ExitWorktree GitStatusCheck
         TodoWrite AskUserQuestion EnterPlanMode ExitPlanMode ReportFindings SetGoal GetGoal PauseGoal WrapUp
         ListMcpResourcesTool ReadMcpResourceTool ReadMcpResourceDirTool RefreshMcpTools ReadWidgetContext
         SearchMcpRegistry WaitForMcpServers ListConnectors SuggestConnectors McpTaskCheck McpTaskResumePolling McpTaskShowQuestion
         AppifactRepl Artifact ArtifactCheck ArtifactComments ArtifactData ClaudeDesign DesignSync Projects
         SendUserFile SendFile SendFeedback SendUserMessage SendToProject SendToProjectContext FetchInboxMessage EndConversation
-        ObserverReport StructuredOutput
+        ObserverReport StructuredOutput ReadCloudSession
         OfferChromeSetup ShareOnboardingGuide ShowOnboardingRolePicker PublishPlugin SuggestPluginInstall SuggestSkills
         ListPlugins ListSkills SearchPlugins SearchSkills Yield
         default
@@ -619,11 +619,14 @@ _claude_completion() {
             ;;
         gateway)
             case "$prev" in
+                --check)
+                    COMPREPLY=($(compgen -W "config" -- "$cur"))
+                    ;;
                 --config)
                     _filedir
                     ;;
                 *)
-                    COMPREPLY=($(compgen -W "--config --help -h" -- "$cur"))
+                    COMPREPLY=($(compgen -W "--check --config --help -h" -- "$cur"))
                     ;;
             esac
             ;;

@@ -286,7 +286,7 @@ claude --settings <TAB>
 - `purge` - Delete a project's Claude Code data (transcripts, tasks, file history, and its entry in ~/.claude.json) from this computer only (with `--all`, `--dry-run`, `--interactive`, `--yes` options)
 - `setup-token` - Set up a long-lived authentication token
 - `doctor` - Check the health of your Claude Code installation
-- `gateway` - Run the enterprise auth/telemetry gateway (with `--config` option)
+- `gateway` - Run the enterprise auth/telemetry gateway (with `--check`, `--config` options)
 - `import` - Import config from another AI coding agent (`codex`, `gemini`, `cursor`) into Claude Code (with `--dry-run`, `--yes` options)
 - `update` - Check for updates and install if available; package-manager installs update through the package manager
 - `plugins` - Alias for `plugin`

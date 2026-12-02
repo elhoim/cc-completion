@@ -61,6 +61,10 @@ def "nu-complete claude import-source" [] {
     [codex gemini cursor]
 }
 
+def "nu-complete claude gateway-check" [] {
+    [config]
+}
+
 # `--autocompact <auto|tokens>` accepts "auto" or any window in the documented
 # 100k-1M range (500k / 200000 / 200 shorthand all parse), so these are
 # round-number hints rather than a closed choice list.
@@ -94,13 +98,13 @@ def "nu-complete claude tools" [] {
         Agent ListAgents Skill SendMessage SubagentHandback Workflow ToolSearch
         TaskCreate TaskGet TaskList TaskStop TaskUpdate GetTask
         Monitor CronCreate CronDelete CronList ScheduleWakeup RemoteTrigger PushNotification ReadNotifications Poll
-        EnterWorktree ExitWorktree
+        EnterWorktree ExitWorktree GitStatusCheck
         TodoWrite AskUserQuestion EnterPlanMode ExitPlanMode ReportFindings SetGoal GetGoal PauseGoal WrapUp
         ListMcpResourcesTool ReadMcpResourceTool ReadMcpResourceDirTool RefreshMcpTools ReadWidgetContext
         SearchMcpRegistry WaitForMcpServers ListConnectors SuggestConnectors McpTaskCheck McpTaskResumePolling McpTaskShowQuestion
         AppifactRepl Artifact ArtifactCheck ArtifactComments ArtifactData ClaudeDesign DesignSync Projects
         SendUserFile SendFile SendFeedback SendUserMessage SendToProject SendToProjectContext FetchInboxMessage EndConversation
-        ObserverReport StructuredOutput
+        ObserverReport StructuredOutput ReadCloudSession
         OfferChromeSetup ShareOnboardingGuide ShowOnboardingRolePicker PublishPlugin SuggestPluginInstall SuggestSkills
         ListPlugins ListSkills SearchPlugins SearchSkills Yield
         default
@@ -913,6 +917,7 @@ export extern "claude doctor" [
 
 # Run the enterprise auth/telemetry gateway
 export extern "claude gateway" [
+    --check: string@"nu-complete claude gateway-check"      # Run these checks (comma or space-separated) and exit without starting
     --config: path                                          # Path to gateway YAML config
     --help(-h)
 ]
