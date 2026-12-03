@@ -283,7 +283,7 @@ _claude_completion() {
                             COMPREPLY=()
                             ;;
                         *)
-                            COMPREPLY=($(compgen -W "--scope --transport --env --header --callback-port --client-id --client-secret --help -s -t -e -H -h" -- "$cur"))
+                            COMPREPLY=($(compgen -W "--scope --transport --env --header --callback-port --client-id --client-secret --web --help -s -t -e -H -h" -- "$cur"))
                             ;;
                     esac
                     ;;

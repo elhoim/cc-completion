@@ -255,7 +255,7 @@ claude --settings <TAB>
   - `logout` - Anthropic アカウントからログアウト
   - `status` - 現在の認証状態を表示 (`--json`, `--text` オプション付き)
 - `mcp` - MCP サーバーの設定・管理
-  - `add` - MCP サーバーを追加 (`--scope`, `--transport`, `--env`, `--header`, `--callback-port`, `--client-id`, `--client-secret` オプション付き)
+  - `add` - MCP サーバーを追加 (`--scope`, `--transport`, `--env`, `--header`, `--callback-port`, `--client-id`, `--client-secret`, `--web` オプション付き)
   - `add-from-claude-desktop` - Claude Desktop から MCP サーバーをインポート (`--scope` オプション付き)
   - `add-json` - JSON 文字列で MCP サーバーを追加 (`--scope`, `--client-secret` オプション付き)
   - `get` - MCP サーバーの詳細を取得

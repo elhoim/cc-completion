@@ -242,6 +242,7 @@ export extern "claude mcp add" [
     --callback-port: int                                        # Callback port
     --client-id: string                                         # Client ID
     --client-secret                                              # Client secret (interactive prompt)
+    --web                                                        # Add as a claude.ai connector
     --help(-h)
     ...args: string
 ]

@@ -255,7 +255,7 @@ claude --settings <TAB>
   - `logout` - Log out of your Anthropic account
   - `status` - Show current authentication status (with `--json`, `--text` options)
 - `mcp` - Configure and manage MCP servers
-  - `add` - Add an MCP server (with `--scope`, `--transport`, `--env`, `--header`, `--callback-port`, `--client-id`, `--client-secret` options)
+  - `add` - Add an MCP server (with `--scope`, `--transport`, `--env`, `--header`, `--callback-port`, `--client-id`, `--client-secret`, `--web` options)
   - `add-from-claude-desktop` - Import MCP servers from Claude Desktop (with `--scope` option)
   - `add-json` - Add an MCP server with a JSON string (with `--scope`, `--client-secret` options)
   - `get` - Get details about an MCP server

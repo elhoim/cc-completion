@@ -264,6 +264,7 @@ _claude() {
                                         '--callback-port[Fixed port for OAuth callback]:port:' \
                                         '--client-id[OAuth client ID]:clientId:' \
                                         '--client-secret[Prompt for OAuth client secret]' \
+                                        '--web[Add the server to claude.ai as a connector]' \
                                         {-h,--help}'[Display help for command]'
                                     ;;
                                 add-from-claude-desktop)
