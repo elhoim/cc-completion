@@ -6,7 +6,7 @@
 
 ## 機能
 
-- **コマンド補完**: `claude` のサブコマンドをタブ補完 (`agents`, `attach`, `logs`, `stop`, `kill`, `rm`, `respawn`, `auto-mode`, `auth`, `mcp`, `plugin`, `plugins`, `setup-token`, `doctor`, `gateway`, `import`, `update`, `upgrade`, `install`, `ultrareview`)
+- **コマンド補完**: `claude` のサブコマンドをタブ補完 (`accept-program`, `agents`, `attach`, `logs`, `stop`, `kill`, `rm`, `respawn`, `auto-mode`, `auth`, `mcp`, `plugin`, `plugins`, `setup-token`, `doctor`, `gateway`, `import`, `update`, `upgrade`, `install`, `ultrareview`)
 - **オプション補完**: すべての CLI オプションとフラグを補完可能
 - **コンテキストに応じた候補表示**: 該当する場合、オプションの値を候補として表示
   - 出力フォーマット: `text`, `json`, `stream-json`
@@ -172,7 +172,7 @@ use /path/to/cc-completion/claude-completions.nu *
 ```bash
 # サブコマンドの補完
 claude <TAB>
-# 表示: agents attach logs stop kill rm respawn auto-mode auth mcp plugin plugins purge setup-token doctor gateway import update upgrade install ultrareview
+# 表示: accept-program agents attach logs stop kill rm respawn auto-mode auth mcp plugin plugins purge setup-token doctor gateway import update upgrade install ultrareview
 
 # オプションの補完
 claude --<TAB>
@@ -239,6 +239,7 @@ claude --settings <TAB>
 
 ## 対応コマンド
 
+- `accept-program` - 移動した、または新しくインストールしたプログラム (git や bwrap など) を Claude Code が実行できるようにする (パス省略時は変更点を一覧表示)
 - `agents` - バックグラウンドエージェントを管理 (`--add-dir`, `--agent`, `--all`, `--allow-dangerously-skip-permissions`, `--cwd`, `--dangerously-skip-permissions`, `--effort`, `--json`, `--mcp-config`, `--model`, `--permission-mode`, `--plugin-dir`, `--restricted`, `--setting-sources`, `--settings`, `--strict-mcp-config` オプション付き)
 - `attach` - バックグラウンドセッションをこのターミナルで開く
 - `logs` - バックグラウンドセッションの直近のターミナル出力を表示

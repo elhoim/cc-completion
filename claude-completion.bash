@@ -7,7 +7,7 @@ _claude_completion() {
     _init_completion || return
 
     # Commands
-    local commands="agents attach logs stop kill rm respawn auto-mode auth mcp plugin plugins purge setup-token doctor gateway import update upgrade install ultrareview"
+    local commands="accept-program agents attach logs stop kill rm respawn auto-mode auth mcp plugin plugins purge setup-token doctor gateway import update upgrade install ultrareview"
 
     # Global options
     local global_opts="
@@ -230,6 +230,13 @@ _claude_completion() {
 
     # Subcommand-specific completion
     case "$cmd" in
+        accept-program)
+            if [[ "$cur" == -* ]]; then
+                COMPREPLY=($(compgen -W "--help -h" -- "$cur"))
+            else
+                _filedir
+            fi
+            ;;
         auth)
             local auth_cmds="login logout status"
             local auth_subcmd

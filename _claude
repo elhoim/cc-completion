@@ -31,6 +31,7 @@ _claude() {
     local -a commands global_opts output_formats input_formats permission_modes models setting_sources
 
     commands=(
+        'accept-program:Let Claude Code run a moved or newly installed program, such as git or bwrap'
         'agents:Manage background agents'
         'attach:Open a background session in this terminal'
         'logs:Print the recent terminal output of a background session'
@@ -570,6 +571,11 @@ _claude() {
                             esac
                             ;;
                     esac
+                    ;;
+                accept-program)
+                    _arguments \
+                        {-h,--help}'[Display help for command]' \
+                        '1: :_files'
                     ;;
                 purge)
                     _arguments \

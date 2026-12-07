@@ -2,7 +2,7 @@
 # Translated from bash completion script
 
 def "nu-complete claude commands" [] {
-    [agents attach logs stop kill rm respawn auto-mode auth mcp plugin plugins purge setup-token doctor gateway import update upgrade install ultrareview]
+    [accept-program agents attach logs stop kill rm respawn auto-mode auth mcp plugin plugins purge setup-token doctor gateway import update upgrade install ultrareview]
 }
 
 def "nu-complete claude output-format" [] {
@@ -819,6 +819,14 @@ export extern "claude plugins marketplace rm" [
     --scope: string@"nu-complete claude scope"               # Remove from specific settings scope
     --help(-h)
     ...args: string
+]
+
+# --- accept-program ---
+
+# Let Claude Code run a moved or newly installed program, such as git or bwrap. With no path, list what changed
+export extern "claude accept-program" [
+    --help(-h)
+    path?: path            # Full path of the program to accept
 ]
 
 # --- purge ---
