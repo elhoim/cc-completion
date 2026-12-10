@@ -13,7 +13,7 @@ _claude_completion() {
     local global_opts="
         --debug --debug-file --verbose --print --output-format --json-schema
         --include-hook-events --include-partial-messages --input-format --forward-subagent-text
-        --dangerously-skip-permissions --allow-dangerously-skip-permissions
+        --dangerously-skip-permissions --allow-dangerously-skip-permissions --allow-account-switch
         --max-budget-usd --replay-user-messages --allowedTools --allowed-tools
         --tools --disallowedTools --disallowed-tools --mcp-config
         --system-prompt --append-system-prompt --system-prompt-snapshot

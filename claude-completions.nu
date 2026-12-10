@@ -132,6 +132,7 @@ export extern claude [
     --input-format: string@"nu-complete claude input-format"    # Input format
     --dangerously-skip-permissions                          # Skip permissions (dangerous)
     --allow-dangerously-skip-permissions                    # Allow skip permissions
+    --allow-account-switch                                  # Let your account resume a session started with another account (--print only)
     --max-budget-usd: number                                # Max budget in USD
     --replay-user-messages                                  # Replay user messages
     --allowedTools: string@"nu-complete claude tools"       # Allowed tools (deprecated)

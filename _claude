@@ -68,6 +68,7 @@ _claude() {
         '--input-format[Input format]:format:(text stream-json)'
         '--dangerously-skip-permissions[Bypass all permission checks]'
         '--allow-dangerously-skip-permissions[Enable bypassing permission checks as an option]'
+        '--allow-account-switch[Let your claude.ai account resume a session started with another account or API key (--print only)]'
         '--max-budget-usd[Maximum dollar amount to spend]:amount:'
         '--replay-user-messages[Re-emit user messages from stdin]'
         '*--allowedTools[Comma or space-separated list of tool names to allow]:tools:_claude_tools'
